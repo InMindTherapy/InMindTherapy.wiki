@@ -1,5 +1,3 @@
-# Anxiety Counseling 
-
 Any reasonable person would agree that you are suffering from pressure? Any reasonable person would agree that you are searching for compelling treatment choices than can help you with overcoming, or perhaps bring you some assistance? Given that this is valid, this article will give you some critical information about Uneasiness Counseling choices which are available to you. 
 
 ## What is Anxiety? 
